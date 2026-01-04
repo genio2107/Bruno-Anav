@@ -1,0 +1,8 @@
+{
+  "name": "TechReport AI - Professional Generator",
+  "description": "Generate comprehensive technical reports from photos using AI-powered analysis, custom AI-generated prompts, and GPS mapping.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
